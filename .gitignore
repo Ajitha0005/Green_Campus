@@ -1,0 +1,10 @@
+/server/config/.env
+/vendor/
+/node_modules/
+*.log
+*.zip
+*.cache
+.DS_Store
+*.js
+!client/assets/js/*.js
+!server/**/*.js
